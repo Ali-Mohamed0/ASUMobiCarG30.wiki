@@ -1,9 +1,6 @@
 Welcome to the ASUMobiCarG30 wiki!
 This is Project is made by a group of students from Faculty of Engineering AinShams University Electrical engineering department 2nd year Starting by 10/2/2018 till 10/5/2018.
 
- Under Supervision of :  Dr Muhammad Sobh
-
-
 Team Members :                    
                                                                                                                                                                                
 1-Ali Mohamed
