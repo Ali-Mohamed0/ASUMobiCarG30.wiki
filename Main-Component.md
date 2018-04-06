@@ -10,7 +10,7 @@
 
 ### Remote Control
 * Mobile Android App .
-* Via BlueTooth Module.
+* BlueTooth Module.
 
 ### Movements:
 * Two Motors.
